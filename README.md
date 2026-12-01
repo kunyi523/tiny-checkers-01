@@ -1,8 +1,14 @@
-# Tiny Checkers Engine
+# Tiny Checkers Engine (4 KB)
 
-A deterministic alpha-beta checkers engine in at most 4 KB of Python.
-Bitboard move generation, transposition table, capture quiescence,
-iterative deepening under a fixed node budget (never a clock).
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/kunyi523/tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/kunyi523/tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Run via the make.fun env at MAKEFUN_ENV_URL: POST /game serves each
-game, POST /move plays the chosen move, until the env answers done.
+A checkers (English draughts) engine in under 4 KB of Python: packed bitboards,
+negamax alpha-beta with a transposition table, killers, capture quiescence with
+a mobility term, and fixed node budgets (deterministic, no clock).
+
+Entry for the [make.fun bounty: The strongest checkers engine in 4 KB of Python](https://make.fun/bounty/tiny-checkers-01-run-20261201).
+
+Run: the harness serves the environment; `python3 main.py` reads
+MAKEFUN_ENV_URL and plays.
